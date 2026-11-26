@@ -1,16 +1,32 @@
-## Hi there 👋
+# About Me
 
-<!--
-**sampreethpreetu/sampreethpreetu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Sampreeth R 👋
 
-Here are some ideas to get you started:
+**Data Analyst | Power BI · SQL · Excel**
+I turn raw data into decision-ready insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Bengaluru, India
+🐍 Currently learning Python
+🔗 [LinkedIn](https://www.linkedin.com/in/sampreeth-r-b1245b203/)
+
+## Skills
+
+- **BI & visualisation:** Power BI (DAX, data modelling)
+- **Data & querying:** SQL, Excel
+- **Learning:** Python
+
+## Projects
+
+### Restaurant Delivery Analytics
+[One-line summary of the business question and what you found.]
+**Tools:** Power BI, [SQL / Excel]
+🔗 [View the repository](https://github.com/sampreethpreetu/MY-FIRST-PROJECT-)
+
+### ShopNest Sales Dashboard
+[One-line summary of the business question and what you found.]
+**Tools:** [tools used]
+🔗 [Project link]
+
+## Get in touch
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/sampreeth-r-b1245b203/).
